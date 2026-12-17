@@ -191,5 +191,5 @@ Distributed under the MIT License. See `LICENSE` for details.
 
 ## Contact
 
-Your Name: your.email@example.com
-Project Link: https://github.com/<your-username>/shareride-ai
+Your Name: maruthit154@gmail.com
+Project Link: https://github.com/<maruthi-t>/shareride-ai
