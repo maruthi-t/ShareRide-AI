@@ -1,0 +1,11 @@
+node_modules/
+.env
+backend/.env
+ml-service/venv/
+ml-service/__pycache__/
+*.pyc
+.DS_Store
+frontend/build/
+frontend/node_modules/
+*.log
+backend/uploads/
